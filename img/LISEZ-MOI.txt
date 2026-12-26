@@ -1,0 +1,5 @@
+Images du portfolio
+
+portrait.jpg : photo des pages À propos et Contact.
+p/ : visuels des projets, en plusieurs largeurs (WebP, plus un JPEG de secours).
+Ils sont affichés dans leur format d'origine, sans recadrage ni agrandissement.

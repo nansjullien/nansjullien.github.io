@@ -311,7 +311,7 @@ h3{ font-size:clamp(24px,2.3vw,32px); line-height:1.12; letter-spacing:-.025em; 
 
 /* ---------- à propos, 404 ---------- */
 .about{ padding:clamp(40px,5vw,72px) var(--px) clamp(64px,8vw,110px); }
-.about-top{ display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:clamp(28px,5vw,80px); margin-top:clamp(28px,3.4vw,48px); align-items:center; }
+.about-top{ display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:clamp(28px,5vw,80px); margin-top:clamp(28px,3.4vw,48px); align-items: start; }
 .about-top img{ border-radius:var(--radius); width:100%; }
 .about-top p{ font-size:18px; color:var(--body); }
 .about-top p + p{ margin-top:16px; }
